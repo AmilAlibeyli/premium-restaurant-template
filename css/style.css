@@ -1,4 +1,3 @@
-
 /* ========================================
    MAISON — FINE DINING RESTAURANT
    GLOBAL STYLES
@@ -33,4 +32,188 @@ body {
     background-color: var(--color-background);
     color: var(--color-text);
     line-height: 1.6;
+}
+
+
+
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.container {
+    width: calc(100% - 80px);
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: var(--color-primary);
+    border-bottom: 1px solid rgba(197, 164, 109, 0.2);
+}
+
+.header-container {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--color-background);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--color-secondary);
+}
+
+/* NAVIGATION */
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    list-style: none;
+}
+
+.nav-link {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(245, 241, 233, 0.8);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-secondary);
+}
+
+/* RESERVATION BUTTON */
+.header-button {
+    padding: 13px 22px;
+    border: 1px solid var(--color-secondary);
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.header-button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+/* ========================================
+   MOBILE MENU BUTTON
+======================================== */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+    border: 1px solid rgba(197, 164, 109, 0.4);
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-secondary);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+
+/* ========================================
+   HAMBURGER MENU ANIMATION
+======================================== */
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+
+
+
+
+/*  RESPONSİVE SECOND  ------------------------------------------------------------------------------------------------------- ----*/
+
+
+/* ========================================
+   RESPONSIVE HEADER
+======================================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: calc(100% - 40px);
+    }
+
+    .header-container {
+        min-height: 75px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    /* Show mobile menu button */
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Mobile navigation */
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 20px;
+        background-color: var(--color-primary);
+        border-top: 1px solid rgba(197, 164, 109, 0.2);
+    }
+
+    .navbar.active {
+        display: block;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .header-button {
+        display: none;
+    }
 }
