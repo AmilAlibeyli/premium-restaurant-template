@@ -395,6 +395,135 @@ body {
 
 
 
+/* ========================================
+   OUR STORY SECTION
+======================================== */
+
+.story-section {
+    padding: 120px 0;
+    background-color: var(--color-background);
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 90px;
+}
+
+/* STORY IMAGE */
+.story-image {
+    position: relative;
+    width: 100%;
+    height: 580px;
+}
+
+.story-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* EXPERIENCE BADGE */
+.story-experience {
+    position: absolute;
+    right: -35px;
+    bottom: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 145px;
+    height: 145px;
+    padding: 15px;
+    background-color: var(--color-secondary);
+    text-align: center;
+}
+
+.experience-number {
+    font-family: var(--font-heading);
+    font-size: 42px;
+    line-height: 1.2;
+    color: var(--color-primary);
+}
+
+.experience-text {
+    max-width: 110px;
+    margin-top: 5px;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-primary);
+}
+
+/* STORY CONTENT */
+.story-content {
+    max-width: 520px;
+}
+
+.story-subtitle {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.story-title {
+    margin-bottom: 25px;
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4vw, 54px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-primary);
+}
+
+.story-title span {
+    display: block;
+    color: var(--color-secondary);
+    font-style: italic;
+}
+
+.story-description {
+    margin-bottom: 18px;
+    color: var(--color-text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* STORY BUTTON */
+.story-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--color-secondary);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.story-button:hover {
+    gap: 22px;
+    color: var(--color-secondary);
+}
+
+.story-button span {
+    font-size: 18px;
+}
+
+
+
+
 
 
 
@@ -427,6 +556,29 @@ body {
     .hero-title {
         font-size: clamp(44px, 6vw, 60px);
     }
+
+    .story-container {
+        gap: 55px;
+    }
+
+    .story-image {
+        height: 480px;
+    }
+
+    .story-experience {
+        right: -20px;
+        width: 125px;
+        height: 125px;
+    }
+
+    .experience-number {
+        font-size: 36px;
+    }
+
+    .story-title {
+        font-size: 42px;
+    }
+
 
 }
 
@@ -532,6 +684,35 @@ body {
         padding-top: 25px;
     }
 
+    .story-section {
+        padding: 80px 0;
+    }
+
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .story-image {
+        height: 450px;
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .story-experience {
+        right: -10px;
+        bottom: 20px;
+    }
+
+    .story-content {
+        max-width: 100%;
+    }
+
+    .story-title {
+        font-size: 42px;
+    }
+
+
 }
 
 
@@ -576,5 +757,41 @@ body {
         font-size: 10px;
         letter-spacing: 1px;
     }
+
+    .story-section {
+        padding: 60px 0;
+    }
+
+    .story-container {
+        gap: 40px;
+    }
+
+    .story-image {
+        height: 350px;
+    }
+
+    .story-experience {
+        width: 110px;
+        height: 110px;
+        right: -5px;
+        bottom: 15px;
+    }
+
+    .experience-number {
+        font-size: 30px;
+    }
+
+    .experience-text {
+        font-size: 8px;
+    }
+
+    .story-title {
+        font-size: 36px;
+    }
+
+    .story-description {
+        font-size: 13px;
+    }
+
 
 }
