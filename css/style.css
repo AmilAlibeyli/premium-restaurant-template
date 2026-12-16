@@ -1,0 +1,36 @@
+
+/* ========================================
+   MAISON — FINE DINING RESTAURANT
+   GLOBAL STYLES
+======================================== */
+
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ROOT VARIABLES */
+:root {
+    --color-primary: #171717;
+    --color-secondary: #C5A46D;
+    --color-background: #F5F1E9;
+    --color-text: #29231F;
+    --color-white: #FFFFFF;
+
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Manrope", sans-serif;
+}
+
+/* BASE STYLES */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+}
