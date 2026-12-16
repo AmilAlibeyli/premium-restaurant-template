@@ -347,6 +347,55 @@ body {
 }
 
 
+/* ========================================
+   TRUST INDICATORS
+======================================== */
+
+.trust-section {
+    padding: 45px 0;
+    background-color: var(--color-primary);
+    border-top: 1px solid rgba(197, 164, 109, 0.2);
+    border-bottom: 1px solid rgba(197, 164, 109, 0.2);
+}
+
+.trust-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+}
+
+.trust-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px 15px;
+    border-right: 1px solid rgba(197, 164, 109, 0.25);
+}
+
+.trust-item:last-child {
+    border-right: none;
+}
+
+.trust-number {
+    margin-bottom: 8px;
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 500;
+    color: var(--color-secondary);
+}
+
+.trust-label {
+    color: var(--color-background);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+
+
+
 
 
 
@@ -466,7 +515,27 @@ body {
     .hero-buttons {
     justify-content: center;
 }
+
+
+.trust-container {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+
+    .trust-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .trust-item:nth-child(3),
+    .trust-item:nth-child(4) {
+        border-top: 1px solid rgba(197, 164, 109, 0.25);
+        padding-top: 25px;
+    }
+
 }
+
+
+
 
 
 /* SMALL MOBILE HERO */
@@ -493,6 +562,19 @@ body {
 
     .hero-image {
         height: 340px;
+    }
+
+    .trust-section {
+        padding: 35px 0;
+    }
+
+    .trust-number {
+        font-size: 29px;
+    }
+
+    .trust-label {
+        font-size: 10px;
+        letter-spacing: 1px;
     }
 
 }
