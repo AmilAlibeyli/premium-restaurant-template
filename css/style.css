@@ -523,6 +523,181 @@ body {
 
 
 
+/* ================================
+   FEATURED DISHES SECTION
+================================ */
+
+.featured-section {
+    padding: 120px 0;
+    background-color: var(--color-white);
+}
+
+.featured-header {
+    max-width: 650px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.featured-subtitle {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.featured-title {
+    margin-bottom: 20px;
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4vw, 54px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-primary);
+}
+
+.featured-title span {
+    display: block;
+    color: var(--color-secondary);
+    font-style: italic;
+}
+
+.featured-description {
+    color: var(--color-text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.dish-card {
+    background-color: var(--color-background);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(23, 23, 23, 0.10);
+}
+
+.dish-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.dish-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.dish-card:hover .dish-image img {
+    transform: scale(1.06);
+}
+
+.dish-content {
+    padding: 28px 25px;
+}
+
+.dish-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--color-secondary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.dish-name {
+    margin-bottom: 12px;
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.dish-description {
+    min-height: 55px;
+    margin-bottom: 22px;
+    color: var(--color-text);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.dish-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(197, 164, 109, 0.3);
+}
+
+.dish-price {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.dish-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.dish-link:hover {
+    gap: 13px;
+    color: var(--color-secondary);
+}
+
+.featured-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+}
+
+.featured-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 28px;
+    border: 1px solid var(--color-secondary);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.featured-button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.featured-button span {
+    font-size: 18px;
+}
+
+
+
+
 
 
 
@@ -577,6 +752,15 @@ body {
 
     .story-title {
         font-size: 42px;
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .dish-image {
+        height: 280px;
     }
 
 
@@ -713,6 +897,30 @@ body {
     }
 
 
+    .featured-section {
+        padding: 80px 0;
+    }
+
+    .featured-header {
+        margin-bottom: 45px;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .dish-image {
+        height: 350px;
+    }
+
+    .featured-action {
+        margin-top: 40px;
+    }
+
+
 }
 
 
@@ -791,6 +999,39 @@ body {
 
     .story-description {
         font-size: 13px;
+    }
+
+    .featured-section {
+        padding: 60px 0;
+    }
+
+    .featured-title {
+        font-size: 36px;
+    }
+
+    .featured-description {
+        font-size: 13px;
+    }
+
+    .dish-image {
+        height: 280px;
+    }
+
+    .dish-content {
+        padding: 23px 20px;
+    }
+
+    .dish-name {
+        font-size: 23px;
+    }
+
+    .dish-description {
+        font-size: 12px;
+    }
+
+    .featured-button {
+        padding: 14px 20px;
+        font-size: 10px;
     }
 
 
