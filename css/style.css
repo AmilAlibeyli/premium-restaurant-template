@@ -1023,6 +1023,146 @@ body {
 
 
 
+/* ================================
+   CHEF / OUR TEAM SECTION
+================================ */
+
+.team-section {
+    padding: 120px 0;
+    background-color: var(--color-background);
+}
+
+.team-header {
+    max-width: 650px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.team-subtitle {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.team-title {
+    margin-bottom: 20px;
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4vw, 54px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-primary);
+}
+
+.team-title span {
+    display: block;
+    color: var(--color-secondary);
+    font-style: italic;
+}
+
+.team-description {
+    color: var(--color-text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.chef-card {
+    background-color: var(--color-white);
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.chef-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+}
+
+.chef-image {
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    background-color: #E8E2D8;
+}
+
+.chef-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.7s ease;
+}
+
+.chef-card:hover .chef-image img {
+    transform: scale(1.06);
+}
+
+.chef-content {
+    padding: 30px;
+    text-align: center;
+}
+
+.chef-role {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--color-secondary);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.chef-content h3 {
+    margin-bottom: 13px;
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.chef-content p {
+    min-height: 68px;
+    margin-bottom: 22px;
+    color: var(--color-text);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.chef-socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.chef-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid rgba(197, 164, 109, 0.5);
+    border-radius: 50%;
+    color: var(--color-primary);
+    font-size: 9px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.chef-socials a:hover {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+
 
 
 
@@ -1125,6 +1265,25 @@ body {
 
     .offer-content h3 {
         font-size: 23px;
+    }
+
+     .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .chef-card:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 12.5px);
+        justify-self: center;
+    }
+
+    .chef-image {
+        height: 340px;
+    }
+
+    .chef-content {
+        padding: 25px;
     }
 
 
@@ -1343,6 +1502,36 @@ body {
         font-size: 25px;
     }
 
+    .team-section {
+        padding: 80px 0;
+    }
+
+    .team-header {
+        margin-bottom: 45px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .chef-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .chef-image {
+        height: 400px;
+    }
+
+    .chef-content {
+        padding: 30px;
+    }
+
+
+
 
 }
 
@@ -1541,6 +1730,34 @@ body {
 
     .offer-price {
         font-size: 23px;
+    }
+
+     .team-section {
+        padding: 60px 0;
+    }
+
+    .team-title {
+        font-size: 36px;
+    }
+
+    .team-description {
+        font-size: 13px;
+    }
+
+    .chef-image {
+        height: 340px;
+    }
+
+    .chef-content {
+        padding: 22px;
+    }
+
+    .chef-content h3 {
+        font-size: 23px;
+    }
+
+    .chef-content p {
+        font-size: 11px;
     }
 
 
