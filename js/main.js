@@ -169,3 +169,80 @@ window.addEventListener("resize", () => {
     });
 })();
 
+
+
+// TESTIMONIALS SLIDER
+
+(() => {
+    const cards = document.querySelectorAll(".testimonial-card");
+    const prevButton = document.querySelector(".testimonial-prev");
+    const nextButton = document.querySelector(".testimonial-next");
+    const dots = document.querySelectorAll(".testimonial-dot");
+
+    if (!cards.length || !prevButton || !nextButton || !dots.length) return;
+
+    let currentIndex = 0;
+    let autoSlide;
+    const prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+    const showSlide = (index) => {
+        currentIndex = (index + cards.length) % cards.length;
+
+        cards.forEach((card, i) => {
+            card.classList.toggle("active", i === currentIndex);
+        });
+
+        dots.forEach((dot, i) => {
+            dot.classList.toggle("active", i === currentIndex);
+
+            if (i === currentIndex) {
+                dot.setAttribute("aria-current", "true");
+            } else {
+                dot.removeAttribute("aria-current");
+            }
+        });
+    };
+
+    const nextSlide = () => {
+        showSlide(currentIndex + 1);
+    };
+
+    const prevSlide = () => {
+        showSlide(currentIndex - 1);
+    };
+
+    const startAutoSlide = () => {
+        clearInterval(autoSlide);
+
+        if (document.hidden || prefersReducedMotion.matches) return;
+
+        autoSlide = setInterval(nextSlide, 5000);
+    };
+
+    nextButton.addEventListener("click", () => {
+        nextSlide();
+        startAutoSlide();
+    });
+
+    prevButton.addEventListener("click", () => {
+        prevSlide();
+        startAutoSlide();
+    });
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener("click", () => {
+            showSlide(index);
+            startAutoSlide();
+        });
+    });
+
+    showSlide(0);
+    startAutoSlide();
+
+    document.addEventListener("visibilitychange", startAutoSlide);
+
+    prefersReducedMotion.addEventListener("change", startAutoSlide);
+})();
+
