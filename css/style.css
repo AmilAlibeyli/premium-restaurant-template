@@ -2366,6 +2366,109 @@ body {
 }
 
 
+/* FOOTER */
+
+.footer {
+    padding: 80px 0 25px;
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.2fr 1.2fr;
+    gap: 50px;
+    padding-bottom: 55px;
+}
+
+/* Brand */
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: var(--color-secondary);
+}
+
+.footer-brand p {
+    max-width: 260px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* Footer Headings */
+
+.footer-container h3 {
+    margin-bottom: 25px;
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Footer Lists */
+
+.footer-container ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+}
+
+.footer-container li,
+.footer-container p,
+.footer-container a:not(.footer-logo) {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.footer-links a,
+.footer-contact a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--color-secondary);
+}
+
+/* Contact */
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+
+
 
 
 
@@ -2624,6 +2727,11 @@ body {
 
     .opening-hours li {
         font-size: 10px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px 35px;
     }
 
 
@@ -3115,11 +3223,51 @@ body {
 
 
 
-
-
-
-
 }
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    
+
+    .footer-contact {
+        align-items: center;
+    }
+
+    .footer {
+    padding: 55px 0 20px;
+}
+
+.footer-container h3 {
+    margin-bottom: 15px;
+}
+
+.footer-container ul {
+    gap: 10px;
+}
+}
+
 
 
 
