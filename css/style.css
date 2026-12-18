@@ -2468,6 +2468,38 @@ body {
 }
 
 
+/* ANNOUNCEMENT BAR */
+
+.announcement-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 8px 15px;
+    background-color: var(--color-primary);
+    text-align: center;
+}
+
+.announcement-bar p {
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+}
+
+.announcement-bar a {
+    color: var(--color-secondary);
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.announcement-bar a:hover {
+    opacity: 0.7;
+}
+
+
+
 
 
 
